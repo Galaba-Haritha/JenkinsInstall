@@ -1,4 +1,3 @@
-curl -fsSL http://get.docker.com -o get-docker.sh
 apt update -y
 apt install fontconfig openjdk-21-jre -y
 sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \
